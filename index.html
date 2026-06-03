@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elite Sport BGA | Academia Deportiva Bucaramanga</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@300;500;700&display=swap" rel="stylesheet"/>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Estilos propios -->
+  
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body data-page="index">
+  <div id="cursor-trail"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">ELITE<span>SPORT</span></a>
+    <ul class="nav-links">
+      <li><a href="#disciplinas">Disciplinas</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="#horarios">Horarios</a></li>
+      <li><a href="multimedia.html">Multimedia</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="hamburger" id="hambBtn" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#disciplinas"   class="mob-link">Disciplinas</a>
+    <a href="servicios.html" class="mob-link">Servicios</a>
+    <a href="#horarios"      class="mob-link">Horarios</a>
+    <a href="multimedia.html" class="mob-link">Multimedia</a>
+    <a href="contacto.html"  class="mob-link">Contacto</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-watermark">SPORT</div>
+
+    <div class="hero-content">
+      <div class="hero-tag"><i class="fa-solid fa-bolt"></i> Academia Deportiva · Bucaramanga</div>
+      <h1 class="hero-title">
+        FORJA TU<br>
+        <span class="accent">MEJOR</span><br>
+        <span class="outline">VERSIÓN</span>
+      </h1>
+      <p class="hero-sub">Entrenamiento de alto rendimiento, disciplina y comunidad. Más de 12 disciplinas deportivas en el corazón de Bucaramanga.</p>
+      <div class="hero-cta">
+        <a href="#disciplinas" class="btn-primary-custom"><span><i class="fa-solid fa-arrow-right me-2"></i>Ver Disciplinas</span></a>
+        <a href="contacto.html" class="btn-outline-custom">Inscríbete</a>
+      </div>
+    </div>
+
+    <div class="scroll-ind">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item"><span class="stat-num" data-target="1200">0</span><span class="stat-label">Atletas activos</span></div>
+      <div class="stat-item"><span class="stat-num" data-target="12">0</span><span class="stat-label">Disciplinas</span></div>
+      <div class="stat-item"><span class="stat-num" data-target="18">0</span><span class="stat-label">Entrenadores</span></div>
+      <div class="stat-item"><span class="stat-num" data-target="95">0</span><span class="stat-label">% Satisfacción</span></div>
+    </div>
+  </section>
+
+  <!-- DISCIPLINAS -->
+  <section id="disciplinas">
+    <div class="intro reveal">
+      <div class="section-tag">Nuestras Disciplinas</div>
+      <h2 class="section-title">ELIGE TU<br><span style="color:var(--naranja)">DEPORTE</span></h2>
+      <p>Desde fútbol y natación hasta artes marciales. Programas diseñados para todos los niveles y edades.</p>
+    </div>
+
+    <div class="disc-grid reveal">
+      <div class="disc-card card-fut">
+        <div class="disc-icon-bg" style="background:url('https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg?auto=compress&cs=tinysrgb&w=800') center/cover"></div>
+        <div class="disc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="disc-info"><h3>FÚTBOL</h3><p>Técnica · Táctica · Físico</p></div>
+      </div>
+      <div class="disc-card card-bas">
+        <div class="disc-icon-bg" style="background:url('https://images.pexels.com/photos/945471/pexels-photo-945471.jpeg?auto=compress&cs=tinysrgb&w=800') center/cover"></div>
+        <div class="disc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="disc-info"><h3>BALONCESTO</h3><p>Manejo · Tiro · Defensa</p></div>
+      </div>
+      <div class="disc-card card-nat">
+        <div class="disc-icon-bg" style="background:url('https://images.pexels.com/photos/261185/pexels-photo-261185.jpeg?auto=compress&cs=tinysrgb&w=800') center/cover"></div>
+        <div class="disc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="disc-info"><h3>NATACIÓN</h3><p>Estilos · Resistencia · Competición</p></div>
+      </div>
+      <div class="disc-card card-box">
+        <div class="disc-icon-bg" style="background:url('https://images.pexels.com/photos/2529149/pexels-photo-2529149.jpeg?auto=compress&cs=tinysrgb&w=800') center/cover"></div>
+        <div class="disc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="disc-info"><h3>BOXEO</h3><p>Técnica · Fuerza · Mental</p></div>
+      </div>
+      <div class="disc-card card-run">
+        <div class="disc-icon-bg" style="background:url('https://images.pexels.com/photos/618612/pexels-photo-618612.jpeg?auto=compress&cs=tinysrgb&w=800') center/cover"></div>
+        <div class="disc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="disc-info"><h3>ATLETISMO</h3><p>Velocidad · Fondo · Saltos</p></div>
+      </div>
+      <div class="disc-card card-vol">
+        <div class="disc-icon-bg" style="background:url('https://images.pexels.com/photos/1277196/pexels-photo-1277196.jpeg?auto=compress&cs=tinysrgb&w=800') center/cover"></div>
+        <div class="disc-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="disc-info"><h3>VOLEIBOL</h3><p>Saque · Recepción · Armada</p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ABOUT STRIP -->
+  <section id="about-strip">
+    <div class="about-strip-inner">
+      <div class="about-strip-text reveal">
+        <div class="section-tag">Nuestra Historia</div>
+        <h2 class="section-title">10 AÑOS<br><span style="color:var(--naranja)">FORMANDO ÉLITE</span></h2>
+        <p>Desde 2015, Elite Sport BGA ha sido el centro de desarrollo deportivo de alto rendimiento más reconocido de Bucaramanga. Formamos atletas integrales: técnica, disciplina y carácter.</p>
+        <a href="servicios.html" class="btn-primary-custom" style="margin-top:2rem;display:inline-flex"><span><i class="fa-solid fa-trophy me-2"></i>Ver Planes</span></a>
+      </div>
+      <div class="about-strip-img reveal">
+        <div class="about-img-wrap">
+          <img src="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=900"
+               alt="Entrenamiento Elite Sport BGA"
+               style="width:100%;height:100%;object-fit:cover;display:block;border-radius:4px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTRENADORES -->
+  <section id="entrenadores">
+    <div class="coaches-header">
+      <div class="reveal">
+        <div class="section-tag">Nuestro Equipo</div>
+        <h2 class="section-title">ENTRENADORES<br><span style="color:var(--naranja)">ÉLITE</span></h2>
+      </div>
+      <a href="servicios.html" class="btn-outline-custom reveal">Ver todos <i class="fa-solid fa-arrow-right ms-2"></i></a>
+    </div>
+    <div class="coaches-grid">
+      <div class="coach-card reveal">
+        <div class="coach-avatar">CL</div>
+        <div class="coach-name">Carlos López</div>
+        <div class="coach-sport"><i class="fa-solid fa-futbol me-1"></i> Fútbol · Head Coach</div>
+        <p class="coach-bio">15 años de experiencia en formación futbolística. Ex-jugador de la liga profesional colombiana.</p>
+        <div class="coach-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="coach-card reveal">
+        <div class="coach-avatar" style="background:linear-gradient(135deg,#003a7a,#1566c6)">MR</div>
+        <div class="coach-name">María Rueda</div>
+        <div class="coach-sport"><i class="fa-solid fa-person-swimming me-1"></i> Natación · Especialista</div>
+        <p class="coach-bio">Medallista nacional en 200m libre. Certificada por la Federación Colombiana de Natación.</p>
+        <div class="coach-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="coach-card reveal">
+        <div class="coach-avatar" style="background:linear-gradient(135deg,#4a0000,#cc2200)">JM</div>
+        <div class="coach-name">Javier Moreno</div>
+        <div class="coach-sport"><i class="fa-solid fa-hand-fist me-1"></i> Boxeo · Entrenador</div>
+        <p class="coach-bio">Campeón departamental de boxeo amateur. Formador de atletas de alto rendimiento desde 2015.</p>
+        <div class="coach-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="coach-card reveal">
+        <div class="coach-avatar" style="background:linear-gradient(135deg,#1a3300,#3a7700)">AP</div>
+        <div class="coach-name">Andrea Pérez</div>
+        <div class="coach-sport"><i class="fa-solid fa-person-running me-1"></i> Atletismo · Técnica</div>
+        <p class="coach-bio">Especialista en sprints y saltos. Licenciada en Ciencias del Deporte, UIS Bucaramanga.</p>
+        <div class="coach-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORARIOS -->
+  <section id="horarios">
+    <div class="reveal">
+      <div class="section-tag">Programación</div>
+      <h2 class="section-title">HORARIOS<br><span style="color:var(--naranja)">SEMANALES</span></h2>
+    </div>
+    <div class="schedule-wrap reveal">
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th>Disciplina</th><th>Días</th><th>Horario</th>
+            <th>Nivel</th><th>Entrenador</th><th>Cupos</th>
+          </tr>
+        </thead>
+        <tbody id="scheduleBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section id="testimonios">
+    <div class="reveal">
+      <div class="section-tag">Lo Que Dicen</div>
+      <h2 class="section-title">VOCES DE<br><span style="color:var(--naranja)">ATLETAS</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <p class="testi-text">"Elite Sport cambió mi vida. Llegué sin experiencia y hoy compito a nivel departamental. Los entrenadores son increíbles."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">DP</div>
+          <div><div class="testi-name">Diego Prada</div><div class="testi-sport">Fútbol · 2 años</div></div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <p class="testi-text">"La metodología de entrenamiento es muy completa. Mejoré mis tiempos en natación en un 30% en solo 6 meses."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#003a7a,#1566c6)">VC</div>
+          <div><div class="testi-name">Valentina Cruz</div><div class="testi-sport">Natación · 1.5 años</div></div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <p class="testi-text">"El ambiente es top. Compañeros motivados, instalaciones excelentes y entrenadores que de verdad se preocupan por tu progreso."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#4a0000,#cc2200)">SM</div>
+          <div><div class="testi-name">Samuel Mejía</div><div class="testi-sport">Boxeo · 3 años</div></div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="cta-inner reveal">
+      <h2>¿LISTO PARA<br><span style="color:var(--naranja)">EMPEZAR?</span></h2>
+      <p>Inscríbete hoy y obtén tu primera semana de entrenamiento completamente gratis. Cupos limitados.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="contacto.html" class="btn-primary-custom"><span><i class="fa-solid fa-trophy me-2"></i>Inscríbete Gratis</span></a>
+        <a href="tel:+576012345678" class="btn-outline-custom"><i class="fa-solid fa-phone me-2"></i>Llámanos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-full">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="font-size:1.8rem">ELITE<span>SPORT</span></a>
+        <p>Academia Deportiva de alto rendimiento en Bucaramanga. Formamos campeones dentro y fuera de la cancha.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Disciplinas</h4>
+        <ul>
+          <li><a href="servicios.html#planes">Fútbol</a></li><li><a href="servicios.html#planes">Baloncesto</a></li>
+          <li><a href="servicios.html#planes">Natación</a></li><li><a href="servicios.html#planes">Boxeo</a></li>
+          <li><a href="servicios.html#planes">Atletismo</a></li><li><a href="servicios.html#planes">Voleibol</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Academia</h4>
+        <ul>
+          <li><a href="#entrenadores">Nosotros</a></li><li><a href="#entrenadores">Entrenadores</a></li>
+          <li><a href="#horarios">Horarios</a></li><li><a href="multimedia.html">Galería</a></li>
+          <li><a href="multimedia.html">Multimedia</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="#"><i class="fa-solid fa-location-dot me-2" style="color:var(--naranja)"></i>Bucaramanga, Santander</a></li>
+          <li><a href="tel:+576012345678"><i class="fa-solid fa-phone me-2" style="color:var(--naranja)"></i>(607) 123 4567</a></li>
+          <li><a href="mailto:info@elitesportbga.com"><i class="fa-solid fa-envelope me-2" style="color:var(--naranja)"></i>info@elitesportbga.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <span>Elite Sport BGA</span>. Todos los derechos reservados.</p>
+      <p>Diseño Web Avanzado · Grupo B191 · UTS Bucaramanga</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

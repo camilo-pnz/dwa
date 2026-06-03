@@ -1,0 +1,633 @@
+{
+  "horarios": [
+    {
+      "deporte": "Fútbol",
+      "dias": "Lun · Mié · Vie",
+      "horario": "7:00 – 9:00 AM",
+      "nivel": "Básico",
+      "entrenador": "Carlos López",
+      "cupos": 15
+    },
+    {
+      "deporte": "Fútbol",
+      "dias": "Mar · Jue · Sáb",
+      "horario": "4:00 – 6:00 PM",
+      "nivel": "Avanzado",
+      "entrenador": "Carlos López",
+      "cupos": 12
+    },
+    {
+      "deporte": "Natación",
+      "dias": "Lun · Mié · Vie",
+      "horario": "6:00 – 7:30 AM",
+      "nivel": "Intermedio",
+      "entrenador": "María Rueda",
+      "cupos": 10
+    },
+    {
+      "deporte": "Boxeo",
+      "dias": "Mar · Jue",
+      "horario": "6:00 – 8:00 PM",
+      "nivel": "Básico",
+      "entrenador": "Javier Moreno",
+      "cupos": 8
+    },
+    {
+      "deporte": "Baloncesto",
+      "dias": "Lun · Mié · Vie",
+      "horario": "5:00 – 7:00 PM",
+      "nivel": "Intermedio",
+      "entrenador": "Luis Gómez",
+      "cupos": 14
+    },
+    {
+      "deporte": "Atletismo",
+      "dias": "Mar · Jue · Sáb",
+      "horario": "6:00 – 8:00 AM",
+      "nivel": "Avanzado",
+      "entrenador": "Andrea Pérez",
+      "cupos": 20
+    },
+    {
+      "deporte": "Voleibol",
+      "dias": "Sáb · Dom",
+      "horario": "9:00 – 11:00 AM",
+      "nivel": "Básico",
+      "entrenador": "Rosa Vargas",
+      "cupos": 16
+    }
+  ],
+  "planes": [
+    {
+      "id": 1,
+      "name": "BÁSICO",
+      "badge": "Starter",
+      "badgeClass": "",
+      "desc": "Para quienes comienzan su aventura deportiva",
+      "price": "89.000",
+      "featured": false,
+      "features": [
+        {
+          "text": "1 disciplina deportiva",
+          "ok": true
+        },
+        {
+          "text": "Acceso a instalaciones (L–V)",
+          "ok": true
+        },
+        {
+          "text": "Evaluación física inicial",
+          "ok": true
+        },
+        {
+          "text": "Clases grupales: 3/semana",
+          "ok": true
+        },
+        {
+          "text": "Plan nutricional básico",
+          "ok": false
+        },
+        {
+          "text": "Sesiones individuales",
+          "ok": false
+        },
+        {
+          "text": "Acceso a piscina",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "PRO",
+      "badge": "Más Popular",
+      "badgeClass": "pop",
+      "desc": "El equilibrio perfecto entre costo y rendimiento",
+      "price": "159.000",
+      "featured": true,
+      "features": [
+        {
+          "text": "2 disciplinas deportivas",
+          "ok": true
+        },
+        {
+          "text": "Acceso ilimitado instalaciones",
+          "ok": true
+        },
+        {
+          "text": "Evaluación física mensual",
+          "ok": true
+        },
+        {
+          "text": "Clases grupales: 5/semana",
+          "ok": true
+        },
+        {
+          "text": "Plan nutricional personalizado",
+          "ok": true
+        },
+        {
+          "text": "2 sesiones individuales/mes",
+          "ok": true
+        },
+        {
+          "text": "Acceso a piscina",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ÉLITE",
+      "badge": "Premium",
+      "badgeClass": "",
+      "desc": "Para atletas comprometidos con el alto rendimiento",
+      "price": "249.000",
+      "featured": false,
+      "features": [
+        {
+          "text": "Disciplinas ilimitadas",
+          "ok": true
+        },
+        {
+          "text": "Acceso 24/7 a instalaciones",
+          "ok": true
+        },
+        {
+          "text": "Evaluación física semanal",
+          "ok": true
+        },
+        {
+          "text": "Clases grupales ilimitadas",
+          "ok": true
+        },
+        {
+          "text": "Plan nutricional + seguimiento",
+          "ok": true
+        },
+        {
+          "text": "8 sesiones individuales/mes",
+          "ok": true
+        },
+        {
+          "text": "Acceso VIP a piscina y spa",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "servicios": [
+    {
+      "id": 1,
+      "cat": "entrenamiento",
+      "topClass": "",
+      "name": "Entrenamiento Personal",
+      "icon": "🏋️",
+      "desc": "Sesiones uno a uno con un entrenador certificado, diseñadas específicamente para tus metas y condición física actual.",
+      "precio": "85.000",
+      "precioLabel": "/ sesión",
+      "rating": 5,
+      "reviews": 48,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "60 min"
+        },
+        {
+          "icon": "fa-user",
+          "text": "Individual"
+        },
+        {
+          "icon": "fa-calendar",
+          "text": "Flexible"
+        }
+      ],
+      "includes": [
+        "Evaluación de condición física",
+        "Plan de entrenamiento personalizado",
+        "Seguimiento de progreso",
+        "Ajuste de técnica y postura",
+        "Acceso a equipos especializados"
+      ]
+    },
+    {
+      "id": 2,
+      "cat": "entrenamiento",
+      "topClass": "green",
+      "name": "Fútbol de Alto Rendimiento",
+      "icon": "⚽",
+      "desc": "Programa intensivo para jugadores que buscan competir a nivel regional y nacional. Técnica, táctica y preparación física.",
+      "precio": "120.000",
+      "precioLabel": "/ mes",
+      "rating": 5,
+      "reviews": 62,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "90 min"
+        },
+        {
+          "icon": "fa-users",
+          "text": "Grupal"
+        },
+        {
+          "icon": "fa-calendar",
+          "text": "3x semana"
+        }
+      ],
+      "includes": [
+        "Entrenamiento técnico y táctico",
+        "Preparación física específica",
+        "Análisis de video",
+        "Torneos internos mensuales",
+        "Nutrición deportiva básica"
+      ]
+    },
+    {
+      "id": 3,
+      "cat": "nutricion",
+      "topClass": "gold",
+      "name": "Nutrición Deportiva",
+      "icon": "🥗",
+      "desc": "Consultas con nutricionistas especializados en deporte. Diseño de planes alimenticios adaptados a tu disciplina y objetivos.",
+      "precio": "75.000",
+      "precioLabel": "/ consulta",
+      "rating": 4,
+      "reviews": 33,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "45 min"
+        },
+        {
+          "icon": "fa-user",
+          "text": "Individual"
+        },
+        {
+          "icon": "fa-leaf",
+          "text": "Personalizado"
+        }
+      ],
+      "includes": [
+        "Evaluación nutricional completa",
+        "Plan alimenticio mensual",
+        "Recetas y suplementación",
+        "Seguimiento semanal por app",
+        "Ajustes según rendimiento"
+      ]
+    },
+    {
+      "id": 4,
+      "cat": "recuperacion",
+      "topClass": "blue",
+      "name": "Fisioterapia Deportiva",
+      "icon": "🤝",
+      "desc": "Tratamiento y prevención de lesiones deportivas. Recuperación acelerada con técnicas modernas de rehabilitación.",
+      "precio": "90.000",
+      "precioLabel": "/ sesión",
+      "rating": 5,
+      "reviews": 41,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "50 min"
+        },
+        {
+          "icon": "fa-user",
+          "text": "Individual"
+        },
+        {
+          "icon": "fa-heart-pulse",
+          "text": "Rehabilitación"
+        }
+      ],
+      "includes": [
+        "Evaluación musculoesquelética",
+        "Terapia manual y masajes",
+        "Electroterapia",
+        "Ejercicios de rehabilitación",
+        "Plan de regreso al deporte"
+      ]
+    },
+    {
+      "id": 5,
+      "cat": "evaluacion",
+      "topClass": "purple",
+      "name": "Test de Rendimiento",
+      "icon": "📊",
+      "desc": "Evaluación completa del rendimiento deportivo: VO2 máx, fuerza, velocidad, flexibilidad y composición corporal.",
+      "precio": "110.000",
+      "precioLabel": "/ prueba",
+      "rating": 5,
+      "reviews": 27,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "2 horas"
+        },
+        {
+          "icon": "fa-user",
+          "text": "Individual"
+        },
+        {
+          "icon": "fa-chart-line",
+          "text": "Informe detallado"
+        }
+      ],
+      "includes": [
+        "Test VO2 máximo",
+        "Análisis de composición corporal",
+        "Prueba de fuerza y potencia",
+        "Test de velocidad y agilidad",
+        "Informe PDF personalizado"
+      ]
+    },
+    {
+      "id": 6,
+      "cat": "grupal",
+      "topClass": "red",
+      "name": "Clases Funcionales",
+      "icon": "🔥",
+      "desc": "Entrenamientos en grupo de alta intensidad que combinan fuerza, cardio y coordinación. Dinámicos y motivadores.",
+      "precio": "45.000",
+      "precioLabel": "/ mes",
+      "rating": 4,
+      "reviews": 89,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "45 min"
+        },
+        {
+          "icon": "fa-users",
+          "text": "Hasta 15 personas"
+        },
+        {
+          "icon": "fa-calendar",
+          "text": "5x semana"
+        }
+      ],
+      "includes": [
+        "Acceso ilimitado a clases",
+        "Calentamiento y enfriamiento",
+        "Variedad de rutinas semanales",
+        "Música y ambiente motivador",
+        "Seguimiento de progreso grupal"
+      ]
+    },
+    {
+      "id": 7,
+      "cat": "recuperacion",
+      "topClass": "blue",
+      "name": "Masajes Deportivos",
+      "icon": "💆",
+      "desc": "Masajes terapéuticos pre y post competencia para optimizar el rendimiento y acelerar la recuperación muscular.",
+      "precio": "65.000",
+      "precioLabel": "/ sesión",
+      "rating": 5,
+      "reviews": 55,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "60 min"
+        },
+        {
+          "icon": "fa-user",
+          "text": "Individual"
+        },
+        {
+          "icon": "fa-spa",
+          "text": "Relajante / Deportivo"
+        }
+      ],
+      "includes": [
+        "Masaje sueco o deportivo",
+        "Técnicas de drenaje linfático",
+        "Crioterapia puntual",
+        "Aromaterapia opcional",
+        "Hidratación post-sesión"
+      ]
+    },
+    {
+      "id": 8,
+      "cat": "grupal",
+      "topClass": "blue",
+      "name": "Natación Grupal",
+      "icon": "🏊",
+      "desc": "Clases de natación para todos los niveles en nuestra piscina semiolímpica climatizada. Instructores certificados.",
+      "precio": "80.000",
+      "precioLabel": "/ mes",
+      "rating": 5,
+      "reviews": 38,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "60 min"
+        },
+        {
+          "icon": "fa-users",
+          "text": "Hasta 8 personas"
+        },
+        {
+          "icon": "fa-water",
+          "text": "Piscina climatizada"
+        }
+      ],
+      "includes": [
+        "Piscina semiolímpica climatizada",
+        "Instrucción de los 4 estilos",
+        "Tabla de progresión técnica",
+        "Evaluación mensual",
+        "Uso de casquete y gafas"
+      ]
+    },
+    {
+      "id": 9,
+      "cat": "evaluacion",
+      "topClass": "purple",
+      "name": "Psicología Deportiva",
+      "icon": "🧠",
+      "desc": "Fortalece tu mente para competir mejor. Manejo del estrés, concentración, motivación y trabajo en equipo.",
+      "precio": "95.000",
+      "precioLabel": "/ sesión",
+      "rating": 4,
+      "reviews": 19,
+      "chips": [
+        {
+          "icon": "fa-clock",
+          "text": "50 min"
+        },
+        {
+          "icon": "fa-user",
+          "text": "Individual / Grupal"
+        },
+        {
+          "icon": "fa-brain",
+          "text": "Mente y rendimiento"
+        }
+      ],
+      "includes": [
+        "Evaluación psicológica deportiva",
+        "Técnicas de visualización",
+        "Control de ansiedad precompetitiva",
+        "Desarrollo de mentalidad ganadora",
+        "Trabajo en liderazgo y equipo"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "id": 1,
+      "title": "Entrenamiento de Alta Intensidad",
+      "sport": "Fútbol",
+      "badge": "FÚTBOL",
+      "dur": "10:03",
+      "thumb": "https://img.youtube.com/vi/jG-Kx6s9F3Q/hqdefault.jpg",
+      "ytId": "jG-Kx6s9F3Q"
+    },
+    {
+      "id": 2,
+      "title": "Técnica de Natación — Estilo Libre",
+      "sport": "Natación",
+      "badge": "NATACIÓN",
+      "dur": "5:47",
+      "thumb": "https://img.youtube.com/vi/uiI6Z_0Q2Io/hqdefault.jpg",
+      "ytId": "uiI6Z_0Q2Io"
+    },
+    {
+      "id": 3,
+      "title": "Sesión de Boxeo y Coordinación",
+      "sport": "Boxeo",
+      "badge": "BOXEO",
+      "dur": "20:00",
+      "thumb": "https://img.youtube.com/vi/LmczabJ0kwA/hqdefault.jpg",
+      "ytId": "LmczabJ0kwA"
+    },
+    {
+      "id": 4,
+      "title": "Sprint y Explosividad — Atletismo",
+      "sport": "Atletismo",
+      "badge": "ATLETISMO",
+      "dur": "8:14",
+      "thumb": "https://img.youtube.com/vi/rYJzSI-Xy9k/hqdefault.jpg",
+      "ytId": "rYJzSI-Xy9k"
+    },
+    {
+      "id": 5,
+      "title": "Entrenamiento Funcional Grupal",
+      "sport": "Funcional",
+      "badge": "FUNCIONAL",
+      "dur": "30:00",
+      "thumb": "https://img.youtube.com/vi/YmJ1Fh-Ix_I/hqdefault.jpg",
+      "ytId": "YmJ1Fh-Ix_I"
+    }
+  ],
+  "galeria": [
+    {
+      "id": 1,
+      "cat": "futbol",
+      "label": "Final Copa BGA 2026",
+      "h": 220,
+      "thumb": "https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "id": 2,
+      "cat": "natacion",
+      "label": "Torneo Regional 2026",
+      "h": 300,
+      "thumb": "https://images.pexels.com/photos/261185/pexels-photo-261185.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "id": 3,
+      "cat": "boxeo",
+      "label": "Ring de Entrenamiento",
+      "h": 200,
+      "thumb": "https://images.pexels.com/photos/2529149/pexels-photo-2529149.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "id": 4,
+      "cat": "atletismo",
+      "label": "Sprint Clasificatorio",
+      "h": 260,
+      "thumb": "https://images.pexels.com/photos/618612/pexels-photo-618612.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "id": 5,
+      "cat": "futbol",
+      "label": "Práctica Técnica",
+      "h": 210,
+      "thumb": "https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "id": 6,
+      "cat": "natacion",
+      "label": "Competencia Libre",
+      "h": 240,
+      "thumb": "https://images.pexels.com/photos/73760/swimming-swimmer-female-race-73760.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "id": 7,
+      "cat": "boxeo",
+      "label": "Sparring Avanzado",
+      "h": 190,
+      "thumb": "https://images.pexels.com/photos/4761671/pexels-photo-4761671.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "id": 8,
+      "cat": "atletismo",
+      "label": "Salto de Altura",
+      "h": 280,
+      "thumb": "https://images.pexels.com/photos/235922/pexels-photo-235922.jpeg?auto=compress&cs=tinysrgb&w=600"
+    }
+  ],
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Power Up",
+      "artist": "Elite BGA Beats",
+      "dur": "3:42",
+      "emoji": "⚡",
+      "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Champion Mindset",
+      "artist": "Sport Vibes",
+      "dur": "4:15",
+      "emoji": "🏆",
+      "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+    },
+    {
+      "id": 3,
+      "title": "No Limits",
+      "artist": "BGA Training Crew",
+      "dur": "3:58",
+      "emoji": "🔥",
+      "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Rise & Grind",
+      "artist": "Athlete Sounds",
+      "dur": "4:30",
+      "emoji": "💪",
+      "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    },
+    {
+      "id": 5,
+      "title": "Final Sprint",
+      "artist": "Speed Mix Studio",
+      "dur": "3:22",
+      "emoji": "🏃",
+      "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    },
+    {
+      "id": 6,
+      "title": "Iron Will",
+      "artist": "Elite BGA Beats",
+      "dur": "5:01",
+      "emoji": "🥊",
+      "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3"
+    }
+  ]
+}
